@@ -2,6 +2,7 @@
 <details>
   <summary>1월 Jan.</summary>
   <ul>
+    <li><a href="https://github.com/TeamGrabit/blog/wiki/2022-01-06">01/06</a></li>
   </ul>
 </details>
 <details>
