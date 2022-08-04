@@ -1,4 +1,4 @@
-## 회의록
+## Meeting
 <details>
   <summary>1월 Jan.</summary>
   <ul>
